@@ -1,0 +1,7 @@
+<Project Sdk="Microsoft.NET.Sdk.Worker">
+  <ItemGroup>
+    <ProjectReference Include="..\MobilityTicketing.Application\MobilityTicketing.Application.csproj" />
+    <ProjectReference Include="..\MobilityTicketing.Infrastructure\MobilityTicketing.Infrastructure.csproj" />
+    <PackageReference Include="Microsoft.Extensions.Hosting" Version="8.0.0" />
+  </ItemGroup>
+</Project>

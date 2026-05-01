@@ -1,0 +1,36 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.8.34309.116
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MobilityTicketing.Domain", "src\MobilityTicketing.Domain\MobilityTicketing.Domain.csproj", "{5BFC1C40-6A37-47F9-8B7C-96C89D38A001}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MobilityTicketing.Application", "src\MobilityTicketing.Application\MobilityTicketing.Application.csproj", "{5BFC1C40-6A37-47F9-8B7C-96C89D38A002}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MobilityTicketing.Infrastructure", "src\MobilityTicketing.Infrastructure\MobilityTicketing.Infrastructure.csproj", "{5BFC1C40-6A37-47F9-8B7C-96C89D38A003}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MobilityTicketing.Api", "src\MobilityTicketing.Api\MobilityTicketing.Api.csproj", "{5BFC1C40-6A37-47F9-8B7C-96C89D38A004}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MobilityTicketing.Worker", "src\MobilityTicketing.Worker\MobilityTicketing.Worker.csproj", "{5BFC1C40-6A37-47F9-8B7C-96C89D38A005}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MobilityTicketing.ReviewTests", "tests\MobilityTicketing.ReviewTests\MobilityTicketing.ReviewTests.csproj", "{5BFC1C40-6A37-47F9-8B7C-96C89D38A006}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{5BFC1C40-6A37-47F9-8B7C-96C89D38A001}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5BFC1C40-6A37-47F9-8B7C-96C89D38A001}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5BFC1C40-6A37-47F9-8B7C-96C89D38A002}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5BFC1C40-6A37-47F9-8B7C-96C89D38A002}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5BFC1C40-6A37-47F9-8B7C-96C89D38A003}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5BFC1C40-6A37-47F9-8B7C-96C89D38A003}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5BFC1C40-6A37-47F9-8B7C-96C89D38A004}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5BFC1C40-6A37-47F9-8B7C-96C89D38A004}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5BFC1C40-6A37-47F9-8B7C-96C89D38A005}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5BFC1C40-6A37-47F9-8B7C-96C89D38A005}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5BFC1C40-6A37-47F9-8B7C-96C89D38A006}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5BFC1C40-6A37-47F9-8B7C-96C89D38A006}.Debug|Any CPU.Build.0 = Debug|Any CPU
+	EndGlobalSection
+EndGlobal
